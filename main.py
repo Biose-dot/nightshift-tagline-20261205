@@ -11,10 +11,18 @@ It names what Nightshift actually measures (x402 agent payments,
 on-chain), makes a concrete claim (counts every payment), and lands
 the honesty twist at the end: its own wrong numbers get corrected
 in public.
+
+Why this wording won the internal draft tournament: it opens with a
+measurable verb ("counts") instead of a vague promise, and it closes
+on the one trait a measurement tool cannot fake — being willing to
+correct itself in the open, where anyone can check the ledger.
 """
 
 import os
 
+# The tagline is a single fixed constant on purpose: the contest entry
+# must be byte-identical every run, so nothing here is templated,
+# truncated, or padded at runtime.
 ENTRY_TEXT = "Nightshift counts every x402 payment on-chain. Every wrong number? Corrected in public."
 
 
